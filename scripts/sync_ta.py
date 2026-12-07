@@ -13,7 +13,7 @@ from common import BUCKET, get_logger, list_objects, s3
 
 PREFIX = os.getenv("TA_PREFIX", "ta_screener/")
 DEST = Path("ta_analysis")
-MANIFEST = DEST / ".sync_manifest.json"  # {relative path: {etag, size}} from the last sync
+MANIFEST = DEST / ".sync_manifest.json"  # {relative path: {etag, size}} of files already synced
 MAX_BYTES = 95 * 1024**2  # GitHub rejects files > 100 MB
 META = Path("screen_meta.json")
 ET = ZoneInfo("America/New_York")  # NYSE time (EST/EDT); tz data ships with pandas' tzdata dependency
@@ -31,21 +31,29 @@ if not objects:
     raise SystemExit(f"no files to sync under s3://{BUCKET}/{PREFIX}")
 
 # Incremental mirror: the previous sync is already checked out, so only fetch objects whose
-# ETag/size differ from the committed manifest, then delete anything no longer upstream.
+# ETag/size differ from the manifest, then delete anything no longer upstream. The manifest is
+# saved after every file so an interrupted run can resume (ta-sync.yml caches ta_analysis/).
+def save_manifest(entries):
+    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    tmp = MANIFEST.with_name(MANIFEST.name + ".part")
+    tmp.write_text(json.dumps(entries, indent=1, sort_keys=True) + "\n")
+    tmp.replace(MANIFEST)
+
+
 old = json.loads(MANIFEST.read_text()) if MANIFEST.is_file() else {}
 new, pending = {}, []
 for o in objects:
     rel = o["Key"][len(PREFIX):]
     sig = {"etag": o["ETag"].strip('"'), "size": o["Size"]}
-    new[rel] = sig
     out = DEST / rel
     if old.get(rel) == sig and out.is_file() and out.stat().st_size == o["Size"]:
+        new[rel] = sig
         continue  # unchanged since last sync
-    pending.append((o, out))
+    pending.append((o, out, rel, sig))
 
 log.info("%d objects upstream, %d to fetch (%.1f MB)",
-         len(objects), len(pending), sum(o["Size"] for o, _ in pending) / 1024**2)
-for i, (o, out) in enumerate(pending, 1):
+         len(objects), len(pending), sum(o["Size"] for o, *_ in pending) / 1024**2)
+for i, (o, out, rel, sig) in enumerate(pending, 1):
     # logged before the download so a stalled file is identifiable
     log.info("[%d/%d] fetching %s (%.1f MB)", i, len(pending), o["Key"], o["Size"] / 1024**2)
     start = time.monotonic()
@@ -53,6 +61,8 @@ for i, (o, out) in enumerate(pending, 1):
     tmp = out.with_name(out.name + ".part")
     client.download_file(BUCKET, o["Key"], str(tmp))
     tmp.replace(out)  # atomic: never leave a half-written file in place
+    new[rel] = sig
+    save_manifest(new)
     log.info("[%d/%d] done in %.1fs", i, len(pending), time.monotonic() - start)
 
 removed = 0
@@ -63,8 +73,7 @@ for p in sorted(DEST.rglob("*"), reverse=True):  # deepest first so emptied dirs
     elif p.is_dir() and not any(p.iterdir()):
         p.rmdir()
 
-MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-MANIFEST.write_text(json.dumps(new, indent=1, sort_keys=True) + "\n")
+save_manifest(new)
 log.info("synced s3://%s/%s into %s/: %d files, %d fetched, %d removed",
          BUCKET, PREFIX, DEST, len(new), len(pending), removed)
 
