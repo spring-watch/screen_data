@@ -4,6 +4,7 @@ Syncs every .parquet file, plus .json, .json.gz and .zst files under GitHub's 10
 screen_meta.json (available run dates + industry list) at the repo root."""
 import json
 import os
+import time
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -32,7 +33,7 @@ if not objects:
 # Incremental mirror: the previous sync is already checked out, so only fetch objects whose
 # ETag/size differ from the committed manifest, then delete anything no longer upstream.
 old = json.loads(MANIFEST.read_text()) if MANIFEST.is_file() else {}
-new, fetched = {}, 0
+new, pending = {}, []
 for o in objects:
     rel = o["Key"][len(PREFIX):]
     sig = {"etag": o["ETag"].strip('"'), "size": o["Size"]}
@@ -40,11 +41,19 @@ for o in objects:
     out = DEST / rel
     if old.get(rel) == sig and out.is_file() and out.stat().st_size == o["Size"]:
         continue  # unchanged since last sync
+    pending.append((o, out))
+
+log.info("%d objects upstream, %d to fetch (%.1f MB)",
+         len(objects), len(pending), sum(o["Size"] for o, _ in pending) / 1024**2)
+for i, (o, out) in enumerate(pending, 1):
+    # logged before the download so a stalled file is identifiable
+    log.info("[%d/%d] fetching %s (%.1f MB)", i, len(pending), o["Key"], o["Size"] / 1024**2)
+    start = time.monotonic()
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_name(out.name + ".part")
     client.download_file(BUCKET, o["Key"], str(tmp))
     tmp.replace(out)  # atomic: never leave a half-written file in place
-    fetched += 1
+    log.info("[%d/%d] done in %.1fs", i, len(pending), time.monotonic() - start)
 
 removed = 0
 for p in sorted(DEST.rglob("*"), reverse=True):  # deepest first so emptied dirs can go too
@@ -57,7 +66,7 @@ for p in sorted(DEST.rglob("*"), reverse=True):  # deepest first so emptied dirs
 MANIFEST.parent.mkdir(parents=True, exist_ok=True)
 MANIFEST.write_text(json.dumps(new, indent=1, sort_keys=True) + "\n")
 log.info("synced s3://%s/%s into %s/: %d files, %d fetched, %d removed",
-         BUCKET, PREFIX, DEST, len(new), fetched, removed)
+         BUCKET, PREFIX, DEST, len(new), len(pending), removed)
 
 
 def write_meta():
