@@ -1,31 +1,31 @@
 {
  "run_date": "2026-12-08",
- "phase": "premarket",
- "generated_at": "2026-12-08T13:15:26+00:00",
+ "phase": "close",
+ "generated_at": "2026-12-09T01:16:51+00:00",
  "last_bar_date": "2026-12-07",
  "snapshot_dates": {
-  "stock": "2026-12-08",
-  "etf": "2026-12-08"
+  "stock": "2026-12-09",
+  "etf": "2026-12-09"
  },
- "agree_count": 5037,
- "denied_count": 6409,
- "disagree_count": 6015,
- "no_data_count": 394,
+ "agree_count": 4911,
+ "denied_count": 6533,
+ "disagree_count": 6141,
+ "no_data_count": 392,
  "error_count": 0,
  "action_counts": {
   "etf": {
    "enter_long": 0,
    "enter_short": 0,
-   "wait": 3435,
-   "no_position": 2127,
-   "no_data": 319,
+   "wait": 3404,
+   "no_position": 2159,
+   "no_data": 317,
    "error": 0
   },
   "stock": {
-   "enter_long": 1,
+   "enter_long": 2,
    "enter_short": 0,
-   "wait": 3871,
-   "no_position": 1618,
+   "wait": 3864,
+   "no_position": 1623,
    "no_data": 75,
    "error": 0
   }
@@ -343,217 +343,217 @@
    "file": "analyst_A.parquet",
    "letters": "A",
    "rows": 937,
-   "agree_rows": 352,
+   "agree_rows": 342,
    "first_sym": "A",
    "last_sym": "AZZ",
-   "bytes": 1447715
+   "bytes": 1451417
   },
   {
    "file": "analyst_B.parquet",
    "letters": "B",
-   "rows": 704,
-   "agree_rows": 326,
+   "rows": 703,
+   "agree_rows": 313,
    "first_sym": "B",
    "last_sym": "BZZ",
-   "bytes": 1154232
+   "bytes": 1155569
   },
   {
    "file": "analyst_C.parquet",
    "letters": "C",
    "rows": 831,
-   "agree_rows": 356,
+   "agree_rows": 352,
    "first_sym": "C",
    "last_sym": "CZZL",
-   "bytes": 1344468
+   "bytes": 1345148
   },
   {
    "file": "analyst_D.parquet",
    "letters": "D",
    "rows": 475,
-   "agree_rows": 240,
+   "agree_rows": 230,
    "first_sym": "D",
    "last_sym": "DZZ",
-   "bytes": 819866
+   "bytes": 820540
   },
   {
    "file": "analyst_E.parquet",
    "letters": "E",
    "rows": 490,
-   "agree_rows": 229,
+   "agree_rows": 215,
    "first_sym": "E",
    "last_sym": "EZU",
-   "bytes": 840888
+   "bytes": 844237
   },
   {
    "file": "analyst_F.parquet",
    "letters": "F",
    "rows": 623,
-   "agree_rows": 288,
+   "agree_rows": 284,
    "first_sym": "F",
    "last_sym": "FYX",
-   "bytes": 1038747
+   "bytes": 1040972
   },
   {
    "file": "analyst_G.parquet",
    "letters": "G",
    "rows": 464,
-   "agree_rows": 213,
+   "agree_rows": 214,
    "first_sym": "G",
    "last_sym": "GYRO",
-   "bytes": 809139
+   "bytes": 809845
   },
   {
    "file": "analyst_H.parquet",
    "letters": "H",
    "rows": 347,
-   "agree_rows": 170,
+   "agree_rows": 167,
    "first_sym": "H",
    "last_sym": "HZN",
-   "bytes": 629608
+   "bytes": 631058
   },
   {
    "file": "analyst_I.parquet",
    "letters": "I",
    "rows": 576,
-   "agree_rows": 227,
+   "agree_rows": 223,
    "first_sym": "IA",
    "last_sym": "IZRL",
-   "bytes": 952639
+   "bytes": 955316
   },
   {
    "file": "analyst_J.parquet",
    "letters": "J",
    "rows": 216,
-   "agree_rows": 109,
+   "agree_rows": 105,
    "first_sym": "J",
    "last_sym": "JZXN",
-   "bytes": 429423
+   "bytes": 430733
   },
   {
    "file": "analyst_K.parquet",
    "letters": "K",
    "rows": 211,
-   "agree_rows": 92,
+   "agree_rows": 98,
    "first_sym": "KAI",
    "last_sym": "KZIA",
-   "bytes": 429721
+   "bytes": 429060
   },
   {
    "file": "analyst_L.parquet",
    "letters": "L",
    "rows": 349,
-   "agree_rows": 139,
+   "agree_rows": 135,
    "first_sym": "L",
    "last_sym": "LZMH",
-   "bytes": 629478
+   "bytes": 631526
   },
   {
    "file": "analyst_M.parquet",
    "letters": "M",
    "rows": 603,
-   "agree_rows": 250,
+   "agree_rows": 243,
    "first_sym": "M",
    "last_sym": "MZZ",
-   "bytes": 988291
+   "bytes": 988714
   },
   {
    "file": "analyst_N.parquet",
    "letters": "N",
    "rows": 425,
-   "agree_rows": 195,
+   "agree_rows": 189,
    "first_sym": "NA",
    "last_sym": "NZAC",
-   "bytes": 745086
+   "bytes": 746483
   },
   {
    "file": "analyst_O.parquet",
    "letters": "O",
    "rows": 268,
-   "agree_rows": 120,
+   "agree_rows": 115,
    "first_sym": "O",
    "last_sym": "OZK",
-   "bytes": 508198
+   "bytes": 511382
   },
   {
    "file": "analyst_P.parquet",
    "letters": "P",
    "rows": 610,
-   "agree_rows": 288,
+   "agree_rows": 273,
    "first_sym": "P",
    "last_sym": "PZZA",
-   "bytes": 1022721
+   "bytes": 1024821
   },
   {
    "file": "analyst_Q.parquet",
    "letters": "Q",
    "rows": 196,
-   "agree_rows": 120,
+   "agree_rows": 118,
    "first_sym": "Q",
    "last_sym": "QYLG",
-   "bytes": 395428
+   "bytes": 396513
   },
   {
    "file": "analyst_R.parquet",
    "letters": "R",
    "rows": 411,
-   "agree_rows": 164,
+   "agree_rows": 159,
    "first_sym": "R",
    "last_sym": "RZV",
-   "bytes": 736939
+   "bytes": 738262
   },
   {
    "file": "analyst_S.parquet",
    "letters": "S",
    "rows": 896,
-   "agree_rows": 378,
+   "agree_rows": 373,
    "first_sym": "S",
    "last_sym": "SZZL",
-   "bytes": 1425078
+   "bytes": 1429948
   },
   {
    "file": "analyst_T.parquet",
    "letters": "T",
    "rows": 605,
-   "agree_rows": 262,
+   "agree_rows": 258,
    "first_sym": "T",
    "last_sym": "TZOO",
-   "bytes": 998629
+   "bytes": 999283
   },
   {
    "file": "analyst_U.parquet",
    "letters": "U",
-   "rows": 249,
-   "agree_rows": 122,
+   "rows": 248,
+   "agree_rows": 115,
    "first_sym": "U",
    "last_sym": "UZX",
-   "bytes": 484946
+   "bytes": 484874
   },
   {
    "file": "analyst_V.parquet",
    "letters": "V",
    "rows": 310,
-   "agree_rows": 111,
+   "agree_rows": 107,
    "first_sym": "V",
    "last_sym": "VZLA",
-   "bytes": 577561
+   "bytes": 579284
   },
   {
    "file": "analyst_W.parquet",
    "letters": "W",
    "rows": 226,
-   "agree_rows": 94,
+   "agree_rows": 91,
    "first_sym": "W",
    "last_sym": "WYY",
-   "bytes": 446969
+   "bytes": 447496
   },
   {
    "file": "analyst_X.parquet",
    "letters": "X",
    "rows": 258,
-   "agree_rows": 127,
+   "agree_rows": 128,
    "first_sym": "XA",
    "last_sym": "XZO",
-   "bytes": 472466
+   "bytes": 472244
   },
   {
    "file": "analyst_Y.parquet",
@@ -562,16 +562,16 @@
    "agree_rows": 36,
    "first_sym": "YAAS",
    "last_sym": "YYYM",
-   "bytes": 217057
+   "bytes": 216820
   },
   {
    "file": "analyst_Z.parquet",
    "letters": "Z",
    "rows": 86,
-   "agree_rows": 29,
+   "agree_rows": 28,
    "first_sym": "Z",
    "last_sym": "ZYN",
-   "bytes": 230593
+   "bytes": 229914
   }
  ]
 }
