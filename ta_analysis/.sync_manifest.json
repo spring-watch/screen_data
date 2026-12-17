@@ -9424,111 +9424,111 @@
   "size": 14851
  },
  "run_date=2026-12-16/analyst_A.parquet": {
-  "etag": "45f968ebad7bce18e2fe5e511d041a66",
-  "size": 1454908
+  "etag": "71d0921332133f21f4079b6125bfad1d",
+  "size": 1459047
  },
  "run_date=2026-12-16/analyst_B.parquet": {
-  "etag": "37965178ce6f076abbf4b6b7447840ff",
-  "size": 1165733
+  "etag": "0bba42dbccd700066419d2fa4409e854",
+  "size": 1167252
  },
  "run_date=2026-12-16/analyst_C.parquet": {
-  "etag": "e5d258186f4d66dcd9d49a7eea7ef615",
-  "size": 1352950
+  "etag": "e81b6df72bee9529a6c2447bcbe2ba1d",
+  "size": 1353790
  },
  "run_date=2026-12-16/analyst_D.parquet": {
-  "etag": "daa6dda578218829c6bac630c22b0c73",
-  "size": 820234
+  "etag": "35f9c2b051d690fa74cd439e2f958341",
+  "size": 821796
  },
  "run_date=2026-12-16/analyst_E.parquet": {
-  "etag": "60969c202ee48ed8bd814033b86d50bb",
-  "size": 854928
+  "etag": "6da51abfb34bbf7a56eeb7030ed4c9eb",
+  "size": 856400
  },
  "run_date=2026-12-16/analyst_F.parquet": {
-  "etag": "fe2b38e16efbb6696a775fe1f77a61ce",
-  "size": 1036324
+  "etag": "7f6b67856279392d9cf9839a4b035973",
+  "size": 1040768
  },
  "run_date=2026-12-16/analyst_G.parquet": {
-  "etag": "10dafb30690a9f92335f83dab3320a0f",
-  "size": 810356
+  "etag": "6a38d02dfa4f95f169e12ea1153582d9",
+  "size": 810185
  },
  "run_date=2026-12-16/analyst_H.parquet": {
-  "etag": "ddd57c1ff9d4b625842c8daa1ed294c4",
-  "size": 628152
+  "etag": "7625ffca64ff40f40981389b59193dd9",
+  "size": 627363
  },
  "run_date=2026-12-16/analyst_I.parquet": {
-  "etag": "9cf20aa0cc2d7c8f7cb633cc517c722d",
-  "size": 961741
+  "etag": "a1baf3bd9c4c2fcbdb9ddf1a2d06d27e",
+  "size": 960193
  },
  "run_date=2026-12-16/analyst_J.parquet": {
-  "etag": "0a23e5c6dc212668f1c998dbb2047bb3",
-  "size": 433215
+  "etag": "4e056c9cd889181cafd0720bd4a1c8e9",
+  "size": 434717
  },
  "run_date=2026-12-16/analyst_K.parquet": {
-  "etag": "363aa5406a180833dad0d4befa6cd244",
-  "size": 431728
+  "etag": "39645aad637d270880b62b02936e4c4d",
+  "size": 431482
  },
  "run_date=2026-12-16/analyst_L.parquet": {
-  "etag": "30d72698bd5ffcb44818bd1ddc63741c",
-  "size": 627608
+  "etag": "f90989ac10398de08c1970e788aab157",
+  "size": 627678
  },
  "run_date=2026-12-16/analyst_M.parquet": {
-  "etag": "892caf2b207740025c777917af63544e",
-  "size": 995944
+  "etag": "abe992a1e962c70b5ef6f35441b153be",
+  "size": 999308
  },
  "run_date=2026-12-16/analyst_N.parquet": {
-  "etag": "e1155096fecd7042bddb71e646ba91d6",
-  "size": 746739
+  "etag": "b6724727aebfc3c84e7dfa31b5926809",
+  "size": 746297
  },
  "run_date=2026-12-16/analyst_O.parquet": {
-  "etag": "ee96c4102599f4df9c259a53c7f966d7",
-  "size": 506003
+  "etag": "1c2dd44c4d3c7fbc02037f93429f59f6",
+  "size": 507782
  },
  "run_date=2026-12-16/analyst_P.parquet": {
-  "etag": "0fe0db81564ccd44ad26a3eddef674b3",
-  "size": 1034171
+  "etag": "7a2fd46d89bf2b295ba85c78c4508538",
+  "size": 1035790
  },
  "run_date=2026-12-16/analyst_Q.parquet": {
-  "etag": "76200e17226481951ab98bd3dd95b3ab",
-  "size": 396767
+  "etag": "bc062d37ad4bf283a702ddc5bff16532",
+  "size": 398074
  },
  "run_date=2026-12-16/analyst_R.parquet": {
-  "etag": "20357c952259cfc3b609b75a88fa3304",
-  "size": 728533
+  "etag": "fb78e6634698de71a0e5f008e8ae015a",
+  "size": 730108
  },
  "run_date=2026-12-16/analyst_S.parquet": {
-  "etag": "9ddcdc4d54e0f9d476a5c9fca1694b42",
-  "size": 1436862
+  "etag": "d7d3fb6aae96c62d88117d361965156a",
+  "size": 1435357
  },
  "run_date=2026-12-16/analyst_T.parquet": {
-  "etag": "92b7684ff85a60dbeee46e391678b85e",
-  "size": 1012274
+  "etag": "9d9b6423e3ef4d093645aa6340bf3ac2",
+  "size": 1012537
  },
  "run_date=2026-12-16/analyst_U.parquet": {
-  "etag": "830510231b71a7bebf5f0a710a77cf21",
-  "size": 483766
+  "etag": "6169848c46a2adab6c6d219dc9c40019",
+  "size": 483041
  },
  "run_date=2026-12-16/analyst_V.parquet": {
-  "etag": "67465d11e1a175f38e9430003bae1ec6",
-  "size": 579545
+  "etag": "c4f90d69f2a8420f3258dbc44e11b7cf",
+  "size": 579450
  },
  "run_date=2026-12-16/analyst_W.parquet": {
-  "etag": "26827388ce496dbf46731385f6ab9f33",
-  "size": 449735
+  "etag": "69dba377ac21172380103203f31a1b99",
+  "size": 449146
  },
  "run_date=2026-12-16/analyst_X.parquet": {
-  "etag": "d7dcf2a5baab55364f314616dad42f72",
-  "size": 478156
+  "etag": "ce11c498d9227e10bd8e1549b13f17eb",
+  "size": 478542
  },
  "run_date=2026-12-16/analyst_Y.parquet": {
-  "etag": "bd965f51311e2dbba27963f67dbda7fd",
-  "size": 216676
+  "etag": "9049a6ea4e801857f537c10fe2a1da7b",
+  "size": 215677
  },
  "run_date=2026-12-16/analyst_Z.parquet": {
-  "etag": "2fbc49d1f3595704bd453184b1ce3651",
-  "size": 227597
+  "etag": "1c5dc9b70ffbfa0f4fba27106b85ae2d",
+  "size": 226992
  },
  "run_date=2026-12-16/metadata.json": {
-  "etag": "81a6a948e775bf7f77a527fe35dfd2c8",
-  "size": 14859
+  "etag": "103c1c70889a132d591a7ef36880d77f",
+  "size": 14819
  }
 }
